@@ -1,6 +1,11 @@
 # catnap
 [![Build Status](https://travis-ci.org/gregwhitaker/catnap.svg?branch=catnap2)](https://travis-ci.org/gregwhitaker/catnap)
 
+> [!IMPORTANT]
+> **Support for the original Catnap project has ended.** For new projects, use [catnap-redux](https://github.com/gregwhitaker/catnap-redux), where Catnap development continues.
+>
+> If your application uses Catnap 2, follow the [migration guide to Catnap 3](https://gregwhitaker.github.io/catnap-redux/migration/).
+
 Catnap is a framework for supporting partial JSON and JSONP responses in RESTful web services by allowing users to supply arbitrary queries in the URL.
 
 Catnap supports partial responses in the following web frameworks:
